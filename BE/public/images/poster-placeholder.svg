@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="200" cy="260" r="56" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-width="2"/>
+  <polygon points="186,238 186,282 224,260" fill="#f59e0b"/>
+  <text x="200" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#cbd5e1">CINEWAVE</text>
+  <text x="200" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">Chưa có ảnh poster</text>
+</svg>
